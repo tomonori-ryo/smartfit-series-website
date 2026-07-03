@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" fill="none" role="img" aria-label="FitEngine technology overview">
+  <defs>
+    <linearGradient id="heroGrad" x1="80" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B8DEF"/>
+      <stop offset="0.45" stop-color="#7B5CFF"/>
+      <stop offset="1" stop-color="#4FD1C5"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4FD1C5"/>
+      <stop offset="1" stop-color="#7B5CFF"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="210" cy="205" rx="150" ry="150" fill="#4FD1C5" fill-opacity="0.08"/>
+  <ellipse cx="210" cy="205" rx="110" ry="110" fill="#7B5CFF" fill-opacity="0.12"/>
+
+  <path d="M360 95c40 18 62 58 58 98" stroke="url(#arcGrad)" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <path d="M368 88l14 8-10 12" stroke="#4FD1C5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="372" y="82" fill="#D8E6FF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Binary Search</text>
+  <text x="372" y="100" fill="#D8E6FF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Optimization</text>
+
+  <g filter="url(#glow)">
+    <path d="M110 55h88c49.706 0 90 40.294 90 90s-40.294 90-90 90h-88V55Z" fill="url(#heroGrad)"/>
+    <path d="M154 82v196" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+    <path d="M154 95h44c24.853 0 45 20.147 45 45s-20.147 45-45 45h-44V95Z" fill="#FFFFFF" fill-opacity="0.16"/>
+    <path d="M154 175h40c22.091 0 40 17.909 40 40s-17.909 40-40 40h-40V175Z" fill="#FFFFFF" fill-opacity="0.1"/>
+    <path d="M146 128l28 28-28 28" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="118" y="118" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700">Auto Text Fit</text>
+  <text x="118" y="138" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700">Multi-Language</text>
+  <text x="118" y="158" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700">Support</text>
+
+  <path d="M170 285c-18 10-40 16-62 16-58 0-105-47-105-105S50 91 108 91c22 0 44 6 62 16" stroke="#4FD1C5" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+  <path d="M250 285c18 10 40 16 62 16 58 0 105-47 105-105S362 91 304 91c-22 0-44 6-62 16" stroke="#7B5CFF" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+
+  <g transform="translate(72 318)">
+    <rect x="0" y="0" width="108" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="22" cy="27" r="10" fill="#5B8DEF"/>
+    <text x="38" y="24" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">SmartFit</text>
+    <text x="38" y="38" fill="#9FB4D9" font-family="Inter, system-ui, sans-serif" font-size="10">Text</text>
+  </g>
+  <g transform="translate(196 318)">
+    <rect x="0" y="0" width="108" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="22" cy="27" r="10" fill="#7B5CFF"/>
+    <text x="38" y="24" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">SmartFit</text>
+    <text x="38" y="38" fill="#9FB4D9" font-family="Inter, system-ui, sans-serif" font-size="10">Box</text>
+  </g>
+  <g transform="translate(320 318)">
+    <rect x="0" y="0" width="108" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="22" cy="27" r="10" fill="#4FD1C5"/>
+    <text x="38" y="24" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">SmartFit</text>
+    <text x="38" y="38" fill="#9FB4D9" font-family="Inter, system-ui, sans-serif" font-size="10">Line</text>
+  </g>
+</svg>
